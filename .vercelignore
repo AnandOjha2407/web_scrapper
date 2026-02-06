@@ -1,0 +1,24 @@
+results/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv
+node_modules/
+frontend/node_modules/
+frontend/build/
+.git/
+.vscode/
+.idea/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+# Exclude Playwright browser binaries (too large for Vercel)
+**/playwright/
+**/.playwright/
+**/ms-playwright/
+
